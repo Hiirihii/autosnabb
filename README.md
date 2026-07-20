@@ -1,2 +1,123 @@
-# autosnabb
-Real-world data infrastructure for autonomous car interior cleaning.
+# Autosnabb
+
+**Building the data infrastructure for autonomous car interior cleaning.**
+
+Autosnabb is developing a scalable platform for collecting high-quality real-world demonstration data for robotic car interior cleaning.
+
+Our mission is to accelerate embodied AI by creating datasets that enable robots to perform one of the most challenging real-world household and automotive cleaning tasks.
+
+---
+
+## Why this matters
+
+Recent advances in Vision-Language-Action (VLA) models have dramatically improved robot capabilities.
+
+However, these models require large amounts of high-quality demonstration data collected in real environments.
+
+Unlike internet images or text, physical interaction data is difficult and expensive to obtain.
+
+Car interior cleaning presents a particularly challenging robotics problem because every vehicle is different:
+
+- Different cabin layouts
+- Varying materials
+- Occlusions
+- Tight spaces
+- Dynamic lighting
+- Human-level dexterity requirements
+
+We believe large-scale demonstration datasets will become a critical component for training future embodied AI systems.
+
+---
+
+## What we are building
+
+Autosnabb focuses on the complete data pipeline:
+
+- Real-world demonstration collection
+- Standardized recording procedures
+- High-quality video capture
+- Dataset quality assurance
+- Annotation workflows
+- Scalable contributor network
+
+---
+
+## Example task
+
+Current focus:
+
+- Car interior vacuuming
+
+Future tasks may include:
+
+- Surface wiping
+- Dashboard cleaning
+- Seat cleaning
+- Complete interior detailing
+
+---
+
+## Recording setup
+
+Current recording configuration:
+
+| Component | Specification |
+|------------|---------------|
+| Camera | GoPro HERO13 Black |
+| Viewpoint | First-person |
+| Resolution | 4K |
+| Frame Rate | 60 FPS |
+| Stabilization | HyperSmooth |
+| Environment | Real customer vehicles |
+
+---
+
+## Vision
+
+We believe that future robots will learn many practical skills from large collections of human demonstrations.
+
+Our long-term vision is to build one of the world's largest datasets for robotic car interior cleaning.
+
+---
+
+## Roadmap
+
+- [x] Project started
+- [x] Recording pipeline
+- [x] Initial hardware setup
+- [ ] First 100 recording sessions
+- [ ] First 1,000 recording sessions
+- [ ] Annotation pipeline
+- [ ] Public dataset samples
+- [ ] Research collaborations
+- [ ] Baseline robotic policies
+
+---
+
+## Collaboration
+
+We are interested in collaborating with:
+
+- Robotics companies
+- Embodied AI researchers
+- Universities
+- Dataset researchers
+- Vision-Language-Action teams
+
+If your organization is interested in using or contributing to this type of data, feel free to reach out.
+
+---
+
+## Status
+
+Autosnabb is currently in the early development stage.
+
+This repository serves as the public home of the project while the data collection infrastructure is being built.
+
+---
+
+## License
+
+All rights reserved.
+
+Code, datasets and documentation remain proprietary unless otherwise specified.
