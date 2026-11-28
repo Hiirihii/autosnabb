@@ -1,8 +1,10 @@
 # Autosnabb
 
-**Building the data infrastructure for autonomous car interior cleaning.**
+**Data infrastructure for robotic car interior cleaning (early-stage project).**
 
-Autosnabb is developing a scalable platform for collecting high-quality real-world demonstration data for robotic car interior cleaning.
+> **Status.** A working internal MVP of the collection platform exists (see [autosnabb-platform-showcase](https://github.com/Hiirihii/autosnabb-platform-showcase)). Sections below marked *planned* describe intended direction, not delivered functionality. No dataset has been published or sold.
+
+Autosnabb is developing a platform for collecting high-quality real-world demonstration data for robotic car interior cleaning.
 
 Our mission is to accelerate embodied AI by creating datasets that enable robots to perform one of the most challenging real-world household and automotive cleaning tasks.
 
@@ -10,7 +12,7 @@ Our mission is to accelerate embodied AI by creating datasets that enable robots
 
 ## Why this matters
 
-Recent advances in Vision-Language-Action (VLA) models have dramatically improved robot capabilities.
+Recent advances in Vision-Language-Action (VLA) models have improved robot capabilities.
 
 However, these models require large amounts of high-quality demonstration data collected in real environments.
 
@@ -25,20 +27,20 @@ Car interior cleaning presents a particularly challenging robotics problem becau
 - Dynamic lighting
 - Human-level dexterity requirements
 
-We believe large-scale demonstration datasets will become a critical component for training future embodied AI systems.
+Large-scale demonstration datasets are likely to matter for training embodied AI systems; this is the project's working hypothesis.
 
 ---
 
 ## What we are building
 
-Autosnabb focuses on the complete data pipeline:
+Intended scope of the data pipeline (collection and review are implemented in the MVP; the rest is *planned*):
 
 - Real-world demonstration collection
 - Standardized recording procedures
 - High-quality video capture
-- Dataset quality assurance
-- Annotation workflows
-- Scalable contributor network
+- Dataset quality assurance (manual review implemented; automated checks *planned*)
+- Annotation workflows (*planned*)
+- Contributor network (*planned* beyond the initial group)
 
 ---
 
@@ -76,7 +78,7 @@ Current recording configuration:
 
 We believe that future robots will learn many practical skills from large collections of human demonstrations.
 
-Our long-term vision is to build one of the world's largest datasets for robotic car interior cleaning.
+Long-term aim (*vision, not a result*): a large, well-documented dataset of human demonstrations for robotic car interior cleaning.
 
 ---
 
