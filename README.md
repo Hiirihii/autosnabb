@@ -2,7 +2,7 @@
 
 **Data infrastructure for robotic car interior cleaning (early-stage project).**
 
-> **Status.** A working internal MVP of the collection platform exists (see [autosnabb-platform-showcase](https://github.com/Hiirihii/autosnabb-platform-showcase)). Sections below marked *planned* describe intended direction, not delivered functionality. No dataset has been published or sold.
+> **Status.** The collection platform is deployed as an MVP at https://www.autosnabb.com (see [autosnabb-platform-showcase](https://github.com/Hiirihii/autosnabb-platform-showcase)). Sections below marked *planned* describe intended direction, not delivered functionality. No dataset has been published or sold, and no contributor or customer numbers are claimed.
 
 Autosnabb is developing a platform for collecting high-quality real-world demonstration data for robotic car interior cleaning.
 
@@ -112,9 +112,9 @@ If your organization is interested in using or contributing to this type of data
 
 ## Status
 
-Autosnabb is currently in the early development stage.
+Early-stage project. The collection platform MVP is deployed (see the status note at the top); the dataset, annotation and quality tooling described above are still being built.
 
-This repository serves as the public home of the project while the data collection infrastructure is being built.
+This repository serves as the public overview of the project.
 
 ---
 
